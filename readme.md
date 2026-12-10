@@ -20,9 +20,9 @@ Release Instructions
 
 Ensure JIRA is up to date and reflecting the state of the branch being released.
 
-Then start the release job on CI at https://ci.hibernate.org/view/Release/job/hibernate-commons-annotations-release/
-
-Navigate to https://oss.sonatype.org/ to close and release the staged repository.
+Start a release from [Publish release or snapshot](https://github.com/hibernate/hibernate-commons-annotations/actions/workflows/publish.yml).
+The workflow marks the HCANN version released after Maven Central promotion.
+See the [shared publishing guide](https://github.com/hibernate/.github/blob/main/PUBLISHING.md) for inputs and recovery.
 
 Contact
 ------------
